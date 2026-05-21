@@ -1,0 +1,13 @@
+data_path: data/online_news_popularity.csv
+
+target_column: shares
+
+transformed_target: log_shares
+
+drop_columns:
+ - url
+ - id
+
+test_size: 0.2
+
+random_state: 42 
